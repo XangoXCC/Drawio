@@ -185,7 +185,7 @@
         </mxCell>
         <mxCell id="de_lS29LbeCTCQM-nIv3-1" connectable="0" parent="UU8XxSL7mmmqKYxdVlo0-3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="GC TIP - IPSec Tunnel" vertex="1">
           <mxGeometry relative="1" x="0.0785" y="-2" as="geometry">
-            <mxPoint x="11" y="13" as="offset" />
+            <mxPoint x="36" y="9" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="UU8XxSL7mmmqKYxdVlo0-6" edge="1" parent="1" source="LpFCpJJtLy2Ta8kGQRxm-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;endArrow=none;endFill=0;" target="9IwPV1PEUAf9_cNait5j-18" value="GC-TIP">
